@@ -1,0 +1,15 @@
+*.ipch
+*.vsidx
+*.sln
+*.vcxproj
+*.user
+*.filters
+.vs/
+x64/
+x64/Release/LogX.pdb
+x64/Release/LogX.exe
+x64/Debug/LogX.pdb
+x64/Debug/LogX.exe
+LogX/LogX.vcxproj
+LogX/LogX.vcxproj.filters
+LogX/LogX.vcxproj.user
